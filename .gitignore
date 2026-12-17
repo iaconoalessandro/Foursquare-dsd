@@ -1,0 +1,17 @@
+# Large raw dataset (2.3 GB - exceeds GitHub limits)
+data/raw/dataset_TIST2015/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/

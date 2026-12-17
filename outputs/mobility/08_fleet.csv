@@ -1,0 +1,31 @@
+h3_7,shift,checkins,users,cars,strategy,group,area
+87194ad32ffffff,Mon–Fri 07–10,2600,152,9,Volume,1,Waterloo / Holborn
+87195da4dffffff,Mon–Fri 07–10,2197,135,7,Volume,3,King's Cross
+87195da49ffffff,Mon–Fri 07–10,1823,113,6,Volume,0,West End
+87194ad30ffffff,Mon–Fri 07–10,1641,118,5,Volume,1,City / Aldgate
+87194ad36ffffff,Mon–Fri 07–10,901,54,3,Volume,1,Clerkenwell
+87194ad32ffffff,Mon–Fri 07–10,2600,152,7,Movement,1,Waterloo / Holborn
+87195da4dffffff,Mon–Fri 07–10,2197,135,6,Movement,3,King's Cross
+87194ad30ffffff,Mon–Fri 07–10,1641,118,6,Movement,1,City / Aldgate
+87195da4bffffff,Mon–Fri 07–10,751,117,6,Movement,1,Hyde Park
+87195da49ffffff,Mon–Fri 07–10,1823,113,5,Movement,0,West End
+87195da49ffffff,Mon–Fri 16–19,3994,343,11,Volume,0,West End
+87194ad32ffffff,Mon–Fri 16–19,2666,299,8,Volume,1,Waterloo / Holborn
+87195da4dffffff,Mon–Fri 16–19,1801,162,5,Volume,3,King's Cross
+87194ad30ffffff,Mon–Fri 16–19,1490,157,4,Volume,1,City / Aldgate
+87194ad16ffffff,Mon–Fri 16–19,816,112,2,Volume,1,Victoria / Belgravia
+87195da49ffffff,Mon–Fri 16–19,3994,343,10,Movement,0,West End
+87194ad32ffffff,Mon–Fri 16–19,2666,299,8,Movement,1,Waterloo / Holborn
+87195da4dffffff,Mon–Fri 16–19,1801,162,5,Movement,3,King's Cross
+87194ad30ffffff,Mon–Fri 16–19,1490,157,4,Movement,1,City / Aldgate
+87194ad16ffffff,Mon–Fri 16–19,816,112,3,Movement,1,Victoria / Belgravia
+87195da49ffffff,Fri–Sat 19–24,2144,167,14,Volume,0,West End
+87194ad32ffffff,Fri–Sat 19–24,928,103,6,Volume,1,Waterloo / Holborn
+87195da4dffffff,Fri–Sat 19–24,539,51,4,Volume,3,King's Cross
+87194ad30ffffff,Fri–Sat 19–24,520,61,3,Volume,1,City / Aldgate
+87194ad36ffffff,Fri–Sat 19–24,441,28,3,Volume,1,Clerkenwell
+87195da49ffffff,Fri–Sat 19–24,2144,167,12,Movement,0,West End
+87194ad32ffffff,Fri–Sat 19–24,928,103,7,Movement,1,Waterloo / Holborn
+87194ad30ffffff,Fri–Sat 19–24,520,61,4,Movement,1,City / Aldgate
+87195da4dffffff,Fri–Sat 19–24,539,51,4,Movement,3,King's Cross
+87195da4bffffff,Fri–Sat 19–24,369,40,3,Movement,1,Hyde Park

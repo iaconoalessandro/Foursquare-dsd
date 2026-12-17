@@ -1,0 +1,9 @@
+station,window,departures,arrivals,net,loss_days,gain_days,lat,lon,h3_7,events,located,imbalance,area,check
+"Argyle Street, Kings Cross",Morning,1170,323,-847,20,1,51.529416,-0.123944,87195da4dffffff,1493,True,847,King's Cross,Bikes
+"Argyle Street, Kings Cross",Afternoon,449,1150,701,2,19,51.529416,-0.123944,87195da4dffffff,1599,True,701,King's Cross,Free docks
+"Holborn Circus, Holborn",Morning,109,1352,1243,1,19,51.51795,-0.108657,87194ad32ffffff,1461,True,1243,Waterloo / Holborn,Free docks
+"Holborn Circus, Holborn",Afternoon,870,214,-656,19,1,51.51795,-0.108657,87194ad32ffffff,1084,True,656,Waterloo / Holborn,Bikes
+"Queen Street 1, Bank",Morning,217,2220,2003,0,21,51.511553,-0.09294,87194ad30ffffff,2437,True,2003,City / Aldgate,Free docks
+"Queen Street 1, Bank",Afternoon,1271,385,-886,20,1,51.511553,-0.09294,87194ad30ffffff,1656,True,886,City / Aldgate,Bikes
+"Waterloo Station 3, Waterloo",Morning,3551,78,-3473,21,0,51.503791,-0.112824,87194ad32ffffff,3629,True,3473,Waterloo / Holborn,Bikes
+"Waterloo Station 3, Waterloo",Afternoon,204,3198,2994,2,19,51.503791,-0.112824,87194ad32ffffff,3402,True,2994,Waterloo / Holborn,Free docks

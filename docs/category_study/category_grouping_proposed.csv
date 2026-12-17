@@ -1,0 +1,415 @@
+category,proposed_class,foursquare_parent,rule,train_checkins,pairs_as_next,repeat_visit_share
+Coffee Shop,Food,Food,Foursquare parent,8438,2782,0.36
+Café,Food,Food,Foursquare parent,6883,2254,0.42
+French Restaurant,Food,Food,Foursquare parent,4308,1203,0.21
+Italian Restaurant,Food,Food,Foursquare parent,4226,1061,0.26
+Fast Food Restaurant,Food,Food,Foursquare parent,2698,1059,0.22
+Restaurant,Food,Food,Foursquare parent,3396,917,0.22
+Sandwich Place,Food,Food,Foursquare parent,2457,856,0.28
+Spanish Restaurant,Food,Food,Foursquare parent,2334,660,0.34
+Pizza Place,Food,Food,Foursquare parent,2221,589,0.26
+Bakery,Food,Food,Foursquare parent,1534,525,0.35
+Tapas Restaurant,Food,Food,Foursquare parent,1531,452,0.21
+American Restaurant,Food,Food,Foursquare parent,1398,398,0.11
+Burger Joint,Food,Food,Foursquare parent,1432,371,0.13
+Japanese Restaurant,Food,Food,Foursquare parent,1389,352,0.23
+Ice Cream Shop,Food,Food,Foursquare parent,689,317,0.15
+Diner,Food,Food,Foursquare parent,1285,313,0.44
+Sushi Restaurant,Food,Food,Foursquare parent,1072,290,0.23
+Dessert Shop,Food,Food,Foursquare parent,637,287,0.15
+Chinese Restaurant,Food,Food,Foursquare parent,950,277,0.17
+Indian Restaurant,Food,Food,Foursquare parent,783,250,0.13
+Breakfast Spot,Food,Food,Foursquare parent,917,225,0.44
+Mediterranean Restaurant,Food,Food,Foursquare parent,762,221,0.37
+Tea Room,Food,Food,Foursquare parent,620,216,0.18
+Asian Restaurant,Food,Food,Foursquare parent,835,213,0.24
+Steakhouse,Food,Food,Foursquare parent,660,197,0.13
+Gastropub,Food,Food,Foursquare parent,752,196,0.21
+Deli / Bodega,Food,Food,Foursquare parent,414,177,0.37
+Seafood Restaurant,Food,Food,Foursquare parent,548,173,0.18
+Mexican Restaurant,Food,Food,Foursquare parent,701,154,0.15
+Portuguese Restaurant,Food,Food,Foursquare parent,471,148,0.11
+Fried Chicken Joint,Food,Food,Foursquare parent,338,141,0.14
+Cupcake Shop,Food,Food,Foursquare parent,366,128,0.22
+Middle Eastern Restaurant,Food,Food,Foursquare parent,425,123,0.16
+Thai Restaurant,Food,Food,Foursquare parent,471,119,0.2
+Snack Place,Food,Food,Foursquare parent,321,108,0.44
+BBQ Joint,Food,Food,Foursquare parent,324,101,0.14
+Ramen / Noodle House,Food,Food,Foursquare parent,344,100,0.11
+Food Court,Food,Food,Foursquare parent,219,94,0.42
+Salad Place,Food,Food,Foursquare parent,310,88,0.34
+Bagel Shop,Food,Food,Foursquare parent,233,82,0.29
+Food Truck,Food,Food,Foursquare parent,144,71,0.17
+Juice Bar,Food,Food,Foursquare parent,191,69,0.22
+Greek Restaurant,Food,Food,Foursquare parent,152,66,0.14
+Food,Food,Food,Foursquare parent,212,63,0.46
+Turkish Restaurant,Food,Food,Foursquare parent,177,62,0.13
+Vegetarian / Vegan Restaurant,Food,Food,Foursquare parent,276,62,0.37
+Argentinian Restaurant,Food,Food,Foursquare parent,260,61,0.18
+Falafel Restaurant,Food,Food,Foursquare parent,160,57,0.24
+Vietnamese Restaurant,Food,Food,Foursquare parent,223,51,0.22
+Korean Restaurant,Food,Food,Foursquare parent,197,45,0.23
+German Restaurant,Food,Food,Foursquare parent,145,43,0.16
+Malaysian Restaurant,Food,Food,Foursquare parent,136,41,0.33
+Fish & Chips Shop,Food,Food,Foursquare parent,113,40,0.2
+Dim Sum Restaurant,Food,Food,Foursquare parent,123,36,0.1
+Burrito Place,Food,Food,Foursquare parent,128,34,0.2
+Brazilian Restaurant,Food,Food,Foursquare parent,127,32,0.08
+Frozen Yogurt,Food,Food,Foursquare parent,65,32,0.05
+Eastern European Restaurant,Food,Food,Foursquare parent,91,28,0.21
+Cafeteria,Food,Food,Foursquare parent,105,25,0.64
+Latin American Restaurant,Food,Food,Foursquare parent,74,25,0.18
+Caribbean Restaurant,Food,Food,Foursquare parent,52,19,0.33
+Moroccan Restaurant,Food,Food,Foursquare parent,88,17,0.18
+Donut Shop,Food,Food,Foursquare parent,48,16,0.27
+Hot Dog Joint,Food,Food,Foursquare parent,42,15,0.0
+African Restaurant,Food,Food,Foursquare parent,55,14,0.25
+Gaming Cafe,Food,Food,Foursquare parent,27,14,0.33
+Paella Restaurant,Food,Food,Foursquare parent,71,14,0.48
+South American Restaurant,Food,Food,Foursquare parent,53,13,0.13
+Molecular Gastronomy Restaurant,Food,Food,Foursquare parent,73,11,0.27
+Yogurt,Food,Food,Foursquare parent,48,11,0.25
+Cuban Restaurant,Food,Food,Foursquare parent,34,10,0.0
+New American Restaurant,Food,Food,Foursquare parent,56,10,0.21
+Australian Restaurant,Food,Food,Foursquare parent,27,9,0.0
+Scandinavian Restaurant,Food,Food,Foursquare parent,32,9,0.09
+Arepa Restaurant,Food,Food,Foursquare parent,37,8,0.49
+Cajun / Creole Restaurant,Food,Food,Foursquare parent,24,8,0.12
+Peruvian Restaurant,Food,Food,Foursquare parent,27,7,0.15
+Taco Place,Food,Food,Foursquare parent,35,7,0.4
+Dumpling Restaurant,Food,Food,Foursquare parent,15,5,0.2
+Gluten-free Restaurant,Food,Food,Foursquare parent,10,4,0.0
+Wings Joint,Food,Food,Foursquare parent,13,4,0.0
+Mac & Cheese Joint,Food,Food,Foursquare parent,15,3,0.6
+Soup Place,Food,Food,Foursquare parent,16,3,0.25
+Indonesian Restaurant,Food,Food,Foursquare parent,8,2,0.0
+Ethiopian Restaurant,Food,Food,Foursquare parent,4,1,0.0
+Internet Cafe,Food,Food,Foursquare parent,5,1,0.0
+Mongolian Restaurant,Food,Food,Foursquare parent,9,1,0.0
+Southern / Soul Food Restaurant,Food,Food,Foursquare parent,1,1,0.0
+Afghan Restaurant,Food,Food,Foursquare parent,2,0,0.0
+Swiss Restaurant,Food,Food,Foursquare parent,5,0,0.0
+Home (private),Home & Lodging,Residence,Foursquare parent,11184,3174,0.87
+Hotel,Home & Lodging,Travel & Transport,moved: a place where people sleep,8796,2293,0.3
+Residential Building (Apartment / Condo),Home & Lodging,Residence,Foursquare parent,2640,861,0.75
+College Residence Hall,Home & Lodging,College & University,moved: a place where people sleep,416,134,0.75
+Hostel,Home & Lodging,Travel & Transport,moved: a place where people sleep,458,116,0.34
+Housing Development,Home & Lodging,Residence,Foursquare parent,346,105,0.41
+Bed & Breakfast,Home & Lodging,Travel & Transport,moved: a place where people sleep,103,31,0.39
+Fraternity House,Home & Lodging,College & University,moved: a place where people sleep,52,20,0.65
+Motel,Home & Lodging,Travel & Transport,moved: a place where people sleep,68,15,0.44
+Assisted Living,Home & Lodging,Residence,Foursquare parent,20,11,0.6
+Resort,Home & Lodging,Travel & Transport,moved: a place where people sleep,27,9,0.0
+Sorority House,Home & Lodging,College & University,moved: a place where people sleep,11,6,0.18
+Boarding House,Home & Lodging,Travel & Transport,moved: a place where people sleep,18,4,0.67
+Hotel Pool,Home & Lodging,Travel & Transport,moved: a place where people sleep,9,1,0.0
+Art Museum,Leisure & Culture,Arts & Entertainment,Foursquare parent,2091,875,0.05
+Church,Leisure & Culture,Professional & Other Places,moved: visited like a landmark or event,1730,807,0.18
+Art Gallery,Leisure & Culture,Arts & Entertainment,Foursquare parent,1595,652,0.1
+General Entertainment,Leisure & Culture,Arts & Entertainment,Foursquare parent,1851,556,0.33
+Gym,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,4960,529,0.89
+Multiplex,Leisure & Culture,Arts & Entertainment,Foursquare parent,2276,521,0.42
+Theater,Leisure & Culture,Arts & Entertainment,Foursquare parent,1604,502,0.14
+Movie Theater,Leisure & Culture,Arts & Entertainment,Foursquare parent,1788,498,0.33
+Music Venue,Leisure & Culture,Arts & Entertainment,Foursquare parent,1716,431,0.23
+Soccer Stadium,Leisure & Culture,Arts & Entertainment,Foursquare parent,1895,425,0.34
+Stadium,Leisure & Culture,Arts & Entertainment,Foursquare parent,1270,381,0.21
+History Museum,Leisure & Culture,Arts & Entertainment,Foursquare parent,809,362,0.06
+Gym / Fitness Center,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,2603,302,0.85
+Museum,Leisure & Culture,Arts & Entertainment,Foursquare parent,598,276,0.06
+Performing Arts Venue,Leisure & Culture,Arts & Entertainment,Foursquare parent,819,274,0.42
+Concert Hall,Leisure & Culture,Arts & Entertainment,Foursquare parent,991,204,0.2
+Science Museum,Leisure & Culture,Arts & Entertainment,Foursquare parent,321,144,0.04
+Fair,Leisure & Culture,Arts & Entertainment,Foursquare parent,433,121,0.31
+Comedy Club,Leisure & Culture,Arts & Entertainment,Foursquare parent,448,114,0.27
+Pool,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,542,101,0.54
+Tennis,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,172,93,0.2
+Opera House,Leisure & Culture,Arts & Entertainment,Foursquare parent,262,88,0.2
+Arcade,Leisure & Culture,Arts & Entertainment,Foursquare parent,216,83,0.45
+Rock Club,Leisure & Culture,Arts & Entertainment,Foursquare parent,300,78,0.17
+Soccer Field,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,271,70,0.51
+Tennis Court,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,183,66,0.45
+Casino,Leisure & Culture,Arts & Entertainment,Foursquare parent,146,65,0.23
+Indie Movie Theater,Leisure & Culture,Arts & Entertainment,Foursquare parent,209,58,0.26
+Zoo,Leisure & Culture,Arts & Entertainment,Foursquare parent,123,55,0.06
+Theme Park,Leisure & Culture,Arts & Entertainment,Foursquare parent,135,47,0.15
+Basketball Stadium,Leisure & Culture,Arts & Entertainment,Foursquare parent,180,38,0.38
+Jazz Club,Leisure & Culture,Arts & Entertainment,Foursquare parent,93,37,0.2
+Athletic & Sport,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,104,36,0.33
+Planetarium,Leisure & Culture,Arts & Entertainment,Foursquare parent,63,36,0.06
+Golf Course,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,211,35,0.62
+Skate Park,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,103,33,0.61
+Bowling Alley,Leisure & Culture,Arts & Entertainment,Foursquare parent,123,32,0.15
+Racetrack,Leisure & Culture,Arts & Entertainment,Foursquare parent,108,32,0.2
+Spiritual Center,Leisure & Culture,Professional & Other Places,moved: visited like a landmark or event,122,30,0.43
+Mosque,Leisure & Culture,Professional & Other Places,moved: visited like a landmark or event,69,28,0.32
+College Gym,Leisure & Culture,College & University,moved: sport and fitness,314,27,0.87
+Gym Pool,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,126,27,0.59
+Track Stadium,Leisure & Culture,Arts & Entertainment,Foursquare parent,77,25,0.25
+Dance Studio,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,66,22,0.36
+Cricket Ground,Leisure & Culture,Arts & Entertainment,Foursquare parent,60,21,0.23
+Aquarium,Leisure & Culture,Arts & Entertainment,Foursquare parent,29,20,0.0
+Stables,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,46,18,0.46
+Yoga Studio,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,126,18,0.63
+Arts & Entertainment,Leisure & Culture,Arts & Entertainment,Foursquare parent,54,16,0.15
+Pool Hall,Leisure & Culture,Arts & Entertainment,Foursquare parent,36,16,0.56
+Skating Rink,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,56,15,0.12
+Athletics & Sports,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,47,12,0.6
+Temple,Leisure & Culture,Professional & Other Places,moved: visited like a landmark or event,27,12,0.22
+Water Park,Leisure & Culture,Arts & Entertainment,Foursquare parent,40,12,0.28
+Basketball Court,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,118,11,0.77
+Martial Arts Dojo,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,65,11,0.8
+Track,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,30,11,0.3
+College Soccer Field,Leisure & Culture,College & University,moved: sport and fitness,31,10,0.45
+Theme Park Ride / Attraction,Leisure & Culture,Arts & Entertainment,Foursquare parent,15,10,0.0
+College Hockey Rink,Leisure & Culture,College & University,moved: sport and fitness,17,7,0.65
+Baseball Field,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,7,6,0.0
+Indie Theater,Leisure & Culture,Arts & Entertainment,Foursquare parent,35,6,0.0
+Baseball Stadium,Leisure & Culture,Arts & Entertainment,Foursquare parent,5,4,0.0
+Ski Area,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,9,4,0.44
+Synagogue,Leisure & Culture,Professional & Other Places,moved: visited like a landmark or event,10,4,0.0
+Football Stadium,Leisure & Culture,Arts & Entertainment,Foursquare parent,22,3,0.5
+Surf Spot,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,5,3,0.2
+College Football Field,Leisure & Culture,College & University,moved: sport and fitness,13,2,0.38
+Hockey Arena,Leisure & Culture,Arts & Entertainment,Foursquare parent,14,2,0.5
+Ski Lodge,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,4,2,0.0
+College Rec Center,Leisure & Culture,College & University,moved: sport and fitness,3,1,0.0
+College Track,Leisure & Culture,College & University,moved: sport and fitness,2,1,0.0
+Climbing Gym,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,5,0,0.0
+College Basketball Court,Leisure & Culture,College & University,moved: sport and fitness,12,0,0.67
+College Stadium,Leisure & Culture,College & University,moved: sport and fitness,11,0,0.0
+College Tennis Court,Leisure & Culture,College & University,moved: sport and fitness,2,0,0.0
+Hockey Field,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,2,0,0.0
+Shrine,Leisure & Culture,Professional & Other Places,moved: visited like a landmark or event,3,0,0.0
+Volleyball Court,Leisure & Culture,Outdoors & Recreation,moved: sport and fitness,8,0,0.62
+Pub,Nightlife,Nightlife Spot,Foursquare parent,8405,2550,0.26
+Bar,Nightlife,Nightlife Spot,Foursquare parent,6675,1864,0.29
+Nightclub,Nightlife,Nightlife Spot,Foursquare parent,3204,815,0.27
+Cocktail Bar,Nightlife,Nightlife Spot,Foursquare parent,2382,640,0.19
+Gay Bar,Nightlife,Nightlife Spot,Foursquare parent,1192,446,0.31
+Lounge,Nightlife,Nightlife Spot,Foursquare parent,1237,302,0.37
+Brewery,Nightlife,Nightlife Spot,Foursquare parent,891,258,0.33
+Wine Bar,Nightlife,Nightlife Spot,Foursquare parent,704,207,0.3
+Beer Garden,Nightlife,Nightlife Spot,Foursquare parent,439,182,0.29
+Hotel Bar,Nightlife,Nightlife Spot,Foursquare parent,393,105,0.36
+Winery,Nightlife,Nightlife Spot,Foursquare parent,258,83,0.36
+Other Nightlife,Nightlife,Nightlife Spot,Foursquare parent,336,82,0.4
+Speakeasy,Nightlife,Nightlife Spot,Foursquare parent,214,66,0.49
+Strip Club,Nightlife,Nightlife Spot,Foursquare parent,172,57,0.49
+Sports Bar,Nightlife,Nightlife Spot,Foursquare parent,181,42,0.26
+Karaoke Bar,Nightlife,Nightlife Spot,Foursquare parent,79,34,0.2
+Dive Bar,Nightlife,Nightlife Spot,Foursquare parent,62,28,0.42
+Hookah Bar,Nightlife,Nightlife Spot,Foursquare parent,59,23,0.15
+Whisky Bar,Nightlife,Nightlife Spot,Foursquare parent,84,20,0.33
+Nightlife Spot,Nightlife,Nightlife Spot,Foursquare parent,95,16,0.68
+Roof Deck,Nightlife,Nightlife Spot,Foursquare parent,26,8,0.54
+Piano Bar,Nightlife,Nightlife Spot,Foursquare parent,17,5,0.59
+Distillery,Nightlife,Nightlife Spot,Foursquare parent,6,3,0.0
+Apres Ski Bar,Nightlife,Nightlife Spot,Foursquare parent,1,1,0.0
+Sake Bar,Nightlife,Nightlife Spot,Foursquare parent,2,0,0.0
+Plaza,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,10896,4841,0.36
+Road,Public space & Outdoors,Travel & Transport,"moved: a street or open place, not a stop",4186,2191,0.44
+Neighborhood,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,4661,2049,0.47
+Park,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,4669,1926,0.35
+Monument / Landmark,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,3027,1562,0.1
+Other Great Outdoors,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,2237,877,0.51
+Bridge,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,1435,872,0.29
+City,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,1804,645,0.57
+Garden,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,1257,589,0.28
+Historic Site,Public space & Outdoors,Arts & Entertainment,"moved: landmark, same as Monument / Landmark",901,466,0.21
+Castle,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,625,400,0.06
+Dog Run,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,308,171,0.82
+Scenic Lookout,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,313,149,0.31
+Pier,Public space & Outdoors,Travel & Transport,"moved: a street or open place, not a stop",187,122,0.3
+Harbor / Marina,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,253,113,0.31
+River,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,264,111,0.26
+Sculpture Garden,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,180,109,0.29
+Playground,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,263,105,0.36
+Lake,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,213,101,0.13
+Cemetery,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,230,99,0.22
+Outdoors & Recreation,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,187,70,0.55
+Rest Area,Public space & Outdoors,Travel & Transport,"moved: a street or open place, not a stop",83,49,0.54
+Hiking Trail,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,90,42,0.3
+Field,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,96,30,0.43
+Public Art,Public space & Outdoors,Arts & Entertainment,"moved: landmark, same as Monument / Landmark",57,24,0.05
+Island,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,36,21,0.19
+Beach,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,49,17,0.33
+Farm,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,38,13,0.13
+Lighthouse,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,20,9,0.7
+Trail,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,6,9,0.5
+Campground,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,19,7,0.32
+Tourist Information Center,Public space & Outdoors,Travel & Transport,"moved: a street or open place, not a stop",14,5,0.29
+Vineyard,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,7,5,0.0
+Hot Spring,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,9,4,0.0
+Mountain,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,9,1,0.0
+Volcanoes,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,1,1,0.0
+Well,Public space & Outdoors,Outdoors & Recreation,Foursquare parent,2,0,0.0
+Grocery Store,Shopping & Services,Shop & Service,Foursquare parent,3993,1592,0.51
+Mall,Shopping & Services,Shop & Service,Foursquare parent,4914,1575,0.41
+Department Store,Shopping & Services,Shop & Service,Foursquare parent,3522,1505,0.24
+Electronics Store,Shopping & Services,Shop & Service,Foursquare parent,2591,1208,0.32
+Clothing Store,Shopping & Services,Shop & Service,Foursquare parent,1850,1111,0.13
+Bookstore,Shopping & Services,Shop & Service,Foursquare parent,934,490,0.18
+Boutique,Shopping & Services,Shop & Service,Foursquare parent,943,477,0.19
+Miscellaneous Shop,Shopping & Services,Shop & Service,Foursquare parent,812,388,0.34
+Farmers Market,Shopping & Services,Shop & Service,Foursquare parent,875,338,0.27
+Bank,Shopping & Services,Shop & Service,Foursquare parent,755,317,0.38
+Sporting Goods Shop,Shopping & Services,Shop & Service,Foursquare parent,564,301,0.14
+Women's Store,Shopping & Services,Shop & Service,Foursquare parent,505,259,0.31
+Furniture / Home Store,Shopping & Services,Shop & Service,Foursquare parent,806,253,0.2
+Salon / Barbershop,Shopping & Services,Shop & Service,Foursquare parent,856,237,0.39
+Toy / Game Store,Shopping & Services,Shop & Service,Foursquare parent,404,222,0.18
+Candy Store,Shopping & Services,Shop & Service,Foursquare parent,367,203,0.2
+Cosmetics Shop,Shopping & Services,Shop & Service,Foursquare parent,440,198,0.21
+Shoe Store,Shopping & Services,Shop & Service,Foursquare parent,301,194,0.09
+Food & Drink Shop,Shopping & Services,Shop & Service,Foursquare parent,408,189,0.45
+Drugstore / Pharmacy,Shopping & Services,Shop & Service,Foursquare parent,316,183,0.28
+Flea Market,Shopping & Services,Shop & Service,Foursquare parent,447,181,0.2
+Market,Shopping & Services,Shop & Service,Foursquare parent,378,177,0.05
+Men's Store,Shopping & Services,Shop & Service,Foursquare parent,289,162,0.19
+Jewelry Store,Shopping & Services,Shop & Service,Foursquare parent,293,148,0.42
+Automotive Shop,Shopping & Services,Shop & Service,Foursquare parent,456,141,0.42
+Mobile Phone Shop,Shopping & Services,Shop & Service,Foursquare parent,404,141,0.08
+Hardware Store,Shopping & Services,Shop & Service,Foursquare parent,341,140,0.45
+Accessories Store,Shopping & Services,Shop & Service,Foursquare parent,200,130,0.09
+Gift Shop,Shopping & Services,Shop & Service,Foursquare parent,189,118,0.07
+Gourmet Shop,Shopping & Services,Shop & Service,Foursquare parent,279,118,0.19
+Convenience Store,Shopping & Services,Shop & Service,Foursquare parent,205,114,0.4
+Music Store,Shopping & Services,Shop & Service,Foursquare parent,207,106,0.17
+Pet Store,Shopping & Services,Shop & Service,Foursquare parent,162,105,0.6
+Record Shop,Shopping & Services,Shop & Service,Foursquare parent,153,77,0.16
+Paper / Office Supplies Store,Shopping & Services,Shop & Service,Foursquare parent,232,76,0.69
+Video Game Store,Shopping & Services,Shop & Service,Foursquare parent,120,66,0.46
+Lingerie Store,Shopping & Services,Shop & Service,Foursquare parent,110,65,0.12
+Spa / Massage,Shopping & Services,Shop & Service,Foursquare parent,290,62,0.38
+Bike Shop,Shopping & Services,Shop & Service,Foursquare parent,125,61,0.23
+Flower Shop,Shopping & Services,Shop & Service,Foursquare parent,167,60,0.2
+Arts & Crafts Store,Shopping & Services,Shop & Service,Foursquare parent,109,54,0.1
+Tailor Shop,Shopping & Services,Shop & Service,Foursquare parent,88,51,0.03
+Shop & Service,Shopping & Services,Shop & Service,Foursquare parent,92,49,0.36
+Smoke Shop,Shopping & Services,Shop & Service,Foursquare parent,107,48,0.24
+Garden Center,Shopping & Services,Shop & Service,Foursquare parent,51,41,0.94
+Car Dealership,Shopping & Services,Shop & Service,Foursquare parent,79,39,0.09
+Laundry Service,Shopping & Services,Shop & Service,Foursquare parent,95,39,0.41
+Newsstand,Shopping & Services,Shop & Service,Foursquare parent,64,37,0.53
+Wine Shop,Shopping & Services,Shop & Service,Foursquare parent,82,37,0.27
+Butcher,Shopping & Services,Shop & Service,Foursquare parent,65,32,0.31
+Liquor Store,Shopping & Services,Shop & Service,Foursquare parent,45,32,0.44
+Health Food Store,Shopping & Services,Shop & Service,Foursquare parent,74,30,0.39
+Thrift / Vintage Store,Shopping & Services,Shop & Service,Foursquare parent,51,27,0.29
+Optical Shop,Shopping & Services,Shop & Service,Foursquare parent,45,26,0.2
+Tattoo Parlor,Shopping & Services,Shop & Service,Foursquare parent,80,26,0.11
+Hobby Shop,Shopping & Services,Shop & Service,Foursquare parent,60,24,0.08
+Camera Store,Shopping & Services,Shop & Service,Foursquare parent,27,20,0.19
+Tanning Salon,Shopping & Services,Shop & Service,Foursquare parent,46,20,0.54
+Veterinarian,Shopping & Services,Shop & Service,Foursquare parent,56,20,0.59
+Kids Store,Shopping & Services,Shop & Service,Foursquare parent,51,19,0.0
+Antique Shop,Shopping & Services,Shop & Service,Foursquare parent,42,18,0.14
+Cheese Shop,Shopping & Services,Shop & Service,Foursquare parent,27,15,0.0
+Nail Salon,Shopping & Services,Shop & Service,Foursquare parent,64,13,0.53
+Board Shop,Shopping & Services,Shop & Service,Foursquare parent,20,12,0.0
+Fish Market,Shopping & Services,Shop & Service,Foursquare parent,21,12,0.29
+Photography Lab,Shopping & Services,Shop & Service,Foursquare parent,23,12,0.0
+Car Wash,Shopping & Services,Shop & Service,Foursquare parent,24,7,0.17
+Real Estate Office,Shopping & Services,Shop & Service,Foursquare parent,16,7,0.75
+Storage Facility,Shopping & Services,Shop & Service,Foursquare parent,24,7,0.12
+Video Store,Shopping & Services,Shop & Service,Foursquare parent,9,5,0.22
+Financial or Legal Service,Shopping & Services,Shop & Service,Foursquare parent,32,2,0.91
+Motorcycle Shop,Shopping & Services,Shop & Service,Foursquare parent,8,2,0.0
+Pet Service,Shopping & Services,Shop & Service,Foursquare parent,1,2,0.0
+Bridal Shop,Shopping & Services,Shop & Service,Foursquare parent,7,1,0.0
+Credit Union,Shopping & Services,Shop & Service,Foursquare parent,1,1,0.0
+Daycare,Shopping & Services,Shop & Service,Foursquare parent,2,1,0.0
+Hunting Supply,Shopping & Services,Shop & Service,Foursquare parent,1,0,0.0
+Train Station,Transport,Travel & Transport,Foursquare parent,23859,7741,0.54
+Subway,Transport,Travel & Transport,Foursquare parent,10854,5851,0.59
+Bus Station,Transport,Travel & Transport,Foursquare parent,2948,1174,0.5
+Bus Line,Transport,Travel & Transport,Foursquare parent,1900,1049,0.58
+Platform,Transport,Travel & Transport,Foursquare parent,1540,806,0.46
+Light Rail,Transport,Travel & Transport,Foursquare parent,1273,714,0.47
+Train,Transport,Travel & Transport,Foursquare parent,741,321,0.56
+Airport Terminal,Transport,Travel & Transport,Foursquare parent,1998,305,0.35
+Airport,Transport,Travel & Transport,Foursquare parent,1459,224,0.4
+General Travel,Transport,Travel & Transport,Foursquare parent,493,199,0.44
+Gas Station / Garage,Transport,Shop & Service,moved: car travel infrastructure,481,193,0.4
+Airport Gate,Transport,Travel & Transport,Foursquare parent,230,151,0.02
+Parking,Transport,Travel & Transport,Foursquare parent,252,144,0.5
+Boat or Ferry,Transport,Travel & Transport,Foursquare parent,203,132,0.08
+Travel Lounge,Transport,Travel & Transport,Foursquare parent,196,89,0.18
+Airport Lounge,Transport,Travel & Transport,Foursquare parent,161,71,0.4
+Taxi,Transport,Travel & Transport,Foursquare parent,94,53,0.67
+Moving Target,Transport,Travel & Transport,Foursquare parent,117,51,0.1
+Bike Rental / Bike Share,Transport,Travel & Transport,Foursquare parent,92,48,0.28
+Plane,Transport,Travel & Transport,Foursquare parent,64,42,0.31
+Rental Car Location,Transport,Travel & Transport,Foursquare parent,56,26,0.3
+Travel & Transport,Transport,Travel & Transport,Foursquare parent,36,12,0.42
+Airport Tram,Transport,Travel & Transport,Foursquare parent,7,6,0.0
+Travel Agency,Transport,Travel & Transport,Foursquare parent,19,6,0.32
+Airport Food Court,Transport,Travel & Transport,Foursquare parent,8,4,0.0
+Ferry,Transport,Travel & Transport,Foursquare parent,0,2,
+Office,Work & Study,Professional & Other Places,Foursquare parent,20847,4845,0.78
+Building,Work & Study,Professional & Other Places,Foursquare parent,4205,1254,0.65
+University,Work & Study,College & University,Foursquare parent,3888,986,0.78
+Coworking Space,Work & Study,Professional & Other Places,Foursquare parent,2566,689,0.7
+Tech Startup,Work & Study,Professional & Other Places,Foursquare parent,2702,555,0.85
+Hospital,Work & Study,Professional & Other Places,Foursquare parent,1963,506,0.54
+Event Space,Work & Study,Professional & Other Places,Foursquare parent,1866,492,0.32
+Government Building,Work & Study,Professional & Other Places,Foursquare parent,1038,375,0.25
+Convention Center,Work & Study,Professional & Other Places,Foursquare parent,1414,361,0.22
+College Academic Building,Work & Study,College & University,Foursquare parent,1246,330,0.69
+General College & University,Work & Study,College & University,Foursquare parent,942,292,0.76
+College Library,Work & Study,College & University,Foursquare parent,887,291,0.71
+College Classroom,Work & Study,College & University,Foursquare parent,723,233,0.73
+City Hall,Work & Study,Professional & Other Places,Foursquare parent,654,214,0.45
+School,Work & Study,Professional & Other Places,Foursquare parent,664,192,0.79
+High School,Work & Study,Professional & Other Places,Foursquare parent,911,181,0.82
+Capitol Building,Work & Study,Professional & Other Places,Foursquare parent,384,180,0.27
+Medical Center,Work & Study,Professional & Other Places,Foursquare parent,693,166,0.49
+Library,Work & Study,Professional & Other Places,Foursquare parent,508,159,0.47
+Post Office,Work & Study,Professional & Other Places,Foursquare parent,532,157,0.33
+Student Center,Work & Study,College & University,Foursquare parent,628,153,0.75
+Professional & Other Places,Work & Study,Professional & Other Places,Foursquare parent,592,125,0.83
+Courthouse,Work & Study,Professional & Other Places,Foursquare parent,310,107,0.55
+Design Studio,Work & Study,Professional & Other Places,Foursquare parent,255,93,0.55
+College Cafeteria,Work & Study,College & University,Foursquare parent,181,92,0.52
+Doctor's Office,Work & Study,Professional & Other Places,Foursquare parent,279,85,0.37
+College Engineering Building,Work & Study,College & University,Foursquare parent,373,84,0.8
+College & University,Work & Study,College & University,Foursquare parent,358,82,0.87
+College Communications Building,Work & Study,College & University,Foursquare parent,311,81,0.85
+College Auditorium,Work & Study,College & University,Foursquare parent,180,75,0.55
+Embassy / Consulate,Work & Study,Professional & Other Places,Foursquare parent,209,73,0.25
+College Science Building,Work & Study,College & University,Foursquare parent,197,72,0.7
+College Administrative Building,Work & Study,College & University,Foursquare parent,269,71,0.65
+Trade School,Work & Study,College & University,Foursquare parent,431,70,0.71
+Conference Room,Work & Study,Professional & Other Places,Foursquare parent,344,63,0.65
+Non-Profit,Work & Study,Professional & Other Places,Foursquare parent,126,61,0.6
+Police Station,Work & Study,Professional & Other Places,Foursquare parent,234,59,0.26
+College Lab,Work & Study,College & University,Foursquare parent,140,57,0.67
+Factory,Work & Study,Professional & Other Places,Foursquare parent,184,53,0.6
+Dentist's Office,Work & Study,Professional & Other Places,Foursquare parent,210,51,0.3
+Meeting Room,Work & Study,Professional & Other Places,Foursquare parent,191,47,0.26
+Radio Station,Work & Study,Professional & Other Places,Foursquare parent,251,46,0.71
+College Arts Building,Work & Study,College & University,Foursquare parent,163,44,0.6
+Law School,Work & Study,College & University,Foursquare parent,283,35,0.87
+Military Base,Work & Study,Professional & Other Places,Foursquare parent,92,35,0.4
+Auditorium,Work & Study,Professional & Other Places,Foursquare parent,101,30,0.34
+Community College,Work & Study,College & University,Foursquare parent,148,30,0.65
+College Math Building,Work & Study,College & University,Foursquare parent,86,29,0.85
+Emergency Room,Work & Study,Professional & Other Places,Foursquare parent,91,28,0.63
+Campaign Office,Work & Study,Professional & Other Places,Foursquare parent,94,20,0.69
+Elementary School,Work & Study,Professional & Other Places,Foursquare parent,71,18,0.49
+College Technology Building,Work & Study,College & University,Foursquare parent,149,17,0.89
+Medical School,Work & Study,College & University,Foursquare parent,101,17,0.6
+College Quad,Work & Study,College & University,Foursquare parent,24,15,0.5
+Nursery School,Work & Study,Professional & Other Places,Foursquare parent,77,14,0.77
+Fire Station,Work & Study,Professional & Other Places,Foursquare parent,18,13,0.0
+College Theater,Work & Study,College & University,Foursquare parent,60,12,0.58
+Voting Booth,Work & Study,Professional & Other Places,Foursquare parent,34,11,0.68
+Laboratory,Work & Study,Professional & Other Places,Foursquare parent,24,10,0.25
+Animal Shelter,Work & Study,Professional & Other Places,Foursquare parent,23,9,0.13
+Funeral Home,Work & Study,Professional & Other Places,Foursquare parent,35,8,0.66
+College Bookstore,Work & Study,College & University,Foursquare parent,12,7,0.0
+College History Building,Work & Study,College & University,Foursquare parent,16,7,0.94
+Recycling Facility,Work & Study,Professional & Other Places,Foursquare parent,19,6,0.79
+Middle School,Work & Study,Professional & Other Places,Foursquare parent,36,4,0.78
+Music School,Work & Study,Professional & Other Places,Foursquare parent,6,1,0.0

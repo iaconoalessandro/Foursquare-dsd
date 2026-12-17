@@ -1,0 +1,122 @@
+<style>
+  body {display:flex;flex-direction:column;background:#fff;color:#183346;font:14px system-ui}
+  #MAP_VARIABLE {flex:1;min-height:0;width:100%;background:#eef1ee}
+  .street-map {filter:saturate(.88)}
+  #tools, #legend, footer {display:flex;flex-wrap:wrap;align-items:center;gap:7px 12px;padding:8px 12px}
+  #tools strong {margin-right:auto}
+  button,select {font:inherit;color:inherit;border:1px solid #bac8d0;padding:5px 8px;background:white;border-radius:6px;cursor:pointer}
+  button:hover,select:hover {background:#e8f4f4}
+  #legend,footer {font-size:12px}
+  #legend span {display:flex;align-items:center;gap:5px}
+  #legend i {width:13px;height:13px;border-radius:3px}
+  footer {justify-content:space-between;color:#43576b}
+  .place {color:#364e60;text-align:center;white-space:nowrap;font:bold 12px system-ui;
+          text-shadow:0 1px 2px white,0 -1px 2px white,1px 0 2px white,-1px 0 2px white}
+  .fleet {color:white;text-align:center;font:bold 12px/20px system-ui;border-radius:50%;
+          background:#152e43;border:1.5px solid white;box-shadow:0 1px 4px #10213155;box-sizing:border-box}
+  .leaflet-popup-content,.leaflet-tooltip {font:13px/1.6 system-ui;color:#183346}
+  @media(max-width:640px){#tools strong{width:100%}#tools, #legend,footer{gap:5px 8px;padding:6px;font-size:12px}}
+</style>
+<header id="tools">
+  <strong id="title"></strong>
+  <select id="shift" aria-label="Time or survey"></select>
+  <select id="strategy" aria-label="Fleet allocation">
+    <option value="2">Movement</option><option value="3">Volume</option><option value="4">Original pilot</option>
+  </select>
+  <button id="whole">All London</button><button id="centre">Central</button>
+</header>
+<div id="legend"></div>
+<footer><span id="hint"></span><span>OpenFreeMap · © OpenMapTiles · © OpenStreetMap contributors · GLA</span></footer>
+<script>
+window.addEventListener("load", () => {
+  const map = MAP_VARIABLE;
+  const byId = id => document.getElementById(id);
+  const model = JSON.parse(byId("payload").textContent);
+  const {shapes, layers, taxi} = model;
+  const shift = byId("shift"), strategy = byId("strategy");
+  byId("title").textContent = model.title;
+  byId("legend").after(map.getContainer());
+  strategy.hidden = !taxi;
+  layers.forEach((layer,i)=>shift.add(new Option(layer.name,i)));
+  const limits = L.latLngBounds(Object.values(shapes).flatMap(shape => shape[1]));
+  const grid = L.layerGroup().addTo(map), detail = L.layerGroup().addTo(map);
+  const positions = L.layerGroup().addTo(map);
+  const current = () => layers[Number(shift.value)];
+  function allLondon() {
+    map.invalidateSize();
+    map.fitBounds(limits, {padding:[10,10], animate:false});
+  }
+  byId("whole").onclick = allLondon;
+  byId("centre").onclick = () => map.setView([51.513,-.118], 12.6);
+  map.setMaxBounds(limits.pad(.35));
+  L.control.scale({imperial:false}).addTo(map);
+  const polygonStyle = color => ({
+    color:color==="#c8d0d5" ? "#788b94":"#f5f9fa", weight:.8, opacity:.7,
+    fillColor:color, fillOpacity:color==="#c8d0d5" ? .19 : map.getZoom()>11.6 ? .34:.72
+  });
+  function details(){
+    detail.clearLayers();
+    const layer=current(), zoom=map.getZoom(), bounds=map.getBounds().pad(.1);
+    grid.eachLayer(poly=>poly.setStyle(polygonStyle(poly.options.fillColor)));
+    const occupied=[];
+    if(taxi){
+      for(const [id, values] of Object.entries(layer.cells)){
+        const cars=values[Number(strategy.value)];
+        if(cars>0)occupied.push(map.latLngToContainerPoint(shapes[id][2]));
+      }
+    }
+    const overview=["Harrow","Uxbridge","Romford","Croydon","Enfield","Richmond","Bromley","Woolwich","Hounslow","Wembley","Barnet","Orpington","Hampstead","Tottenham","Wimbledon"];
+    for(const [name,ll] of Object.entries(model.labels)){
+      if(name==="London" || !bounds.contains(ll) || (zoom<11.5 && !overview.includes(name)))continue;
+      const p=map.latLngToContainerPoint(ll);
+      if(occupied.some(q=> Math.abs(q.x-p.x)<85 && Math.abs(q.y-p.y)<24))continue;
+      const icon=L.divIcon({className:"place",iconSize:[100,18],html:name});
+      L.marker(ll,{icon,interactive:false,keyboard:false}).addTo(detail);
+      occupied.push(p);
+    }
+    if(taxi){
+      const count = Object.values(layer.cells).reduce((total,cell)=>total+cell[Number(strategy.value)],0);
+      byId("hint").textContent=count+" simulated cars · select a hexagon for details";
+      return;
+    }
+    const sites=layer.parking;
+    const threshold=sites?12.5:11.2;
+    byId("hint").textContent=layer.points.length.toLocaleString("en-GB")+(sites?" parking sites":" stations")+
+      (zoom<threshold?" · zoom in for individual points":" · select a point")+" · Powered by TfL Open Data";
+    if(sites)for(const [lat,lon,name,radius] of layer.circles){
+      L.circle([lat,lon],{radius,color:"#195376",weight:2,fill:false}).bindTooltip(name).addTo(detail);
+    }
+    if(zoom<threshold)return;
+    for(const [lat,lon,n,name] of layer.points){
+      if(!bounds.contains([lat,lon]))continue;
+      const color=sites?"#075640":n<0?"#006c68":n>0?"#bd4818":"#696a79";
+      const text=sites?(n===null?"Capacity unknown":n+" spaces")+" · "+name:name+" · net "+(n>0?"+":"")+n;
+      L.circleMarker([lat,lon],{radius:sites?3:5,color:"white",weight:1,fillColor:color,fillOpacity:.95})
+        .bindTooltip(text).bindPopup(text).addTo(detail);
+    }
+  }
+  function draw(){
+    map.closePopup(); grid.clearLayers(); positions.clearLayers();
+    const layer=current();
+    byId("legend").innerHTML="<b>"+layer.unit+"</b>"+layer.legend.map(([color,text])=>
+      '<span><i style="background:'+color+'"></i>'+text+'</span>').join("");
+    for(const [id, values] of Object.entries(layer.cells)){
+      const [name,ring,centre] = shapes[id], [color,info] = values;
+      const tooltip="<b>"+name+"</b><br>"+info;
+      const popup=tooltip+"<br>H3 · "+id;
+      L.polygon(ring,polygonStyle(color)).bindTooltip(tooltip,{sticky:true}).bindPopup(popup).addTo(grid);
+      if(!taxi)continue;
+      const cars=values[Number(strategy.value)];
+      if(cars>0){
+        const icon=L.divIcon({className:"fleet",iconSize:[23,23],html:String(cars)});
+        L.marker(centre,{icon,title:name+" · "+cars+" cars"}).bindTooltip(tooltip).bindPopup(popup).addTo(positions);
+      }
+    }
+    details();
+  }
+  shift.onchange=draw; strategy.onchange=draw;
+  allLondon(); draw();
+  map.on("moveend",details);
+  new ResizeObserver(()=>map.invalidateSize()).observe(map.getContainer());
+});
+</script>
